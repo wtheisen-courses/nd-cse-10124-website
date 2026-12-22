@@ -7,7 +7,7 @@ permalink: "lab_{{ lab.numberStr }}.html"
 layout: base.njk
 tags: lab
 eleventyComputed:
-  title: "{{ lab.title }} ({{ lab.points }} pts.)"
+  title: "{{ lab.title }}{% if lab.points %} ({{ lab.points }} pts.){% endif %}"
 icon: fa-book
 navigation:
   - name: "Home"
