@@ -16,12 +16,7 @@ navigation:
 ---
 
 {% set reading_number = reading.numberStr %}
-{% set reading_display = reading.readingDisplay %}
-{% set assignment_resource = resources | findAssignmentResource(reading_display, '') %}
-{% set quiz_link = '' %}
-{% if assignment_resource %}
-    {% set quiz_link = assignment_resource.link %}
-{% endif %}
+{% set quiz_link = reading.link %}
 
 {% if reading_number == "01" %}
     {% set term_code = semesterInfo | termCode %}
@@ -137,7 +132,7 @@ navigation:
 
     <h3>Syllabus: <a href="index.html">CSE 10124 Building ChatGPT</a></h3>
 
-    <p>Most weeks you will have a reading assignment followed by a brief quiz that will cover the two upcoming lectures. Each of the two will have a primary reading and then a link to a number of additional resources that I encourage you to explore if you're interested. Once completing the readings, use the link below to access the canvas quiz. Quizzes are due at 3:00 PM on the day of the first lecture for the topic.</p>
+    <p>Most weeks you will have a reading assignment followed by a brief quiz that will cover the two upcoming lectures. Each of the two will have a primary reading and then a link to a number of additional resources that I encourage you to explore if you're interested. Once completing the readings, use the link below to access the canvas quiz. Quizzes are due before class on the day of the first lecture for the topic.</p>
 
     <div class="alert alert-info">
     <strong>Note</strong>: We will be a little lenient on this first reading quiz.
@@ -153,13 +148,12 @@ navigation:
 {% if reading.topics | length %}
 <h2>Topics</h2>
 {% for topic in reading.topics %}
-    {% set topic_id = topic | lectureIdFor %}
-    {% set topic_resources = resources[topic_id] if resources[topic_id] else [] %}
+    {% set topic_resources = resources[topic.slug] %}
 
-    <h3>{{ topic }}</h3>
+    <h3>{{ topic.title }}</h3>
 
     {% if topic_resources | length %}
-        {% set resourcesForSection = topic_resources %}
+        {% set resourcesList = topic_resources %}
         {% include "resource_sections.njk" %}
     {% else %}
         <p><em>No resources available for this topic yet.</em></p>
