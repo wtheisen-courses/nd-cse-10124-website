@@ -94,11 +94,11 @@ extraScript: "static/js/index.js"
                 <td class="text-center">10 &times; 5</td>
             </tr>
             <tr>
-                <td><span class="label label-danger">Midterm</span> Midterm Exam (15 points for turning in <a class="label label-success" href="practice_packet_01.html">Practice Packet 01</a>)</td>
+                <td><span class="label label-danger">Midterm</span> Midterm Exam (15 points for turning in {% if pageOf['packet-01'] %}<a class="label label-success" href="{{ pageOf['packet-01'] }}">Practice Packet 01</a>{% else %}Practice Packet 01{% endif %})</td>
                 <td class="text-center">1 &times; 75</td>
             </tr>
             <tr>
-                <td><span class="label label-danger">Exam</span> Final Exam (25 points for turning in <a class="label label-success" href="practice_packet_02.html">Practice Packet 02</a>)</td>
+                <td><span class="label label-danger">Exam</span> Final Exam (25 points for turning in {% if pageOf['packet-02'] %}<a class="label label-success" href="{{ pageOf['packet-02'] }}">Practice Packet 02</a>{% else %}Practice Packet 02{% endif %})</td>
                 <td class="text-center">1 &times; 125</td>
             </tr>
             <tr>
