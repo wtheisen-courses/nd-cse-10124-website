@@ -14,7 +14,7 @@ owner edits. Install the same source as a container-bound script in:
 3. Enable the manifest in **Project Settings**, then replace it with
    `appsscript.json` from this directory.
 4. In **Project Settings > Script properties**, add `GITHUB_TOKEN` with a
-   fine-grained token restricted to the `wtheisen/nd-cse-10124` repository and
+   fine-grained token restricted to the `wtheisen-courses/nd-cse-10124-website` repository and
    **Actions: write** permission.
 5. Run `setupPublisher` once and approve the requested Google permissions.
 6. Reload the spreadsheet. The owner will see **Website > Publish website now**.
@@ -34,7 +34,7 @@ rare case where multiple sheets request builds at nearly the same time.
 ## Notebook sync (CSE 10124 - Resources only)
 
 `Notebooks.js` takes the notebooks the Book Editor makes (its **Make notebook** button on a BaLLM chapter) into Drive
-and onto this site. Every ten minutes it reads `ballm/notebooks.json` from `wtheisen/ai-landing-page` and, for each
+and onto this site. Every ten minutes it reads `ballm/notebooks.json` from `wtheisen-courses/ai-landing-page` and, for each
 notebook that is new or changed:
 
 - writes it into the CSE 10124 **Notebooks** folder, replacing the content of the file with the same name, so the
