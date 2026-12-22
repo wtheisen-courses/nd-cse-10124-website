@@ -1,0 +1,55 @@
+---
+pagination:
+  data: assessments
+  size: 1
+  alias: assessment
+permalink: "{{ assessment.slug }}.html"
+layout: base.njk
+eleventyComputed:
+  title: "{{ assessment.title }}"
+icon: fa-file-text-o
+navigation:
+  - name: "Home"
+    link: "index.html#schedule"
+    icon: "fa-calendar"
+---
+<p class="lead">{% if assessment.isPractice %}Prepare for Exam {{ assessment.number }} with the practice packet below.{% else %}Exam materials and solutions will be available here after the exam.{% endif %}</p>
+<p><strong>Scheduled date:</strong> {{ assessment.date }}. See Canvas for submission deadlines.</p>
+
+<h2>{% if assessment.isPractice %}Practice packet{% else %}Exam{% endif %}</h2>
+{% if assessment.link %}
+<div class="alert alert-success">
+  {% if assessment.copies %}
+  <a href="{{ assessment.open }}">Make a copy of {{ assessment.title }}</a>
+  {% else %}
+  <a href="{{ assessment.link }}">Open {{ assessment.title }}</a>
+  {% endif %}
+</div>
+{% else %}
+<p class="text-muted">{% if assessment.isPractice %}The practice packet{% else %}The exam document{% endif %} has not been posted yet.</p>
+{% endif %}
+
+{% if assessment.preview %}
+<h2>Document preview</h2>
+<p>Read the document below, or <a href="{{ assessment.link }}" target="_blank" rel="noopener">open the original in a new tab</a>.{% if assessment.copies %} Use the copy button above to work in your own document.{% endif %}</p>
+<div class="embed-responsive embed-responsive-4by3">
+  <iframe class="embed-responsive-item course-embed" width="100%" height="800" src="{{ assessment.preview }}" title="{{ assessment.title }} preview" loading="lazy"></iframe>
+</div>
+{% endif %}
+
+{% if assessment.isPractice %}
+<h2>Submission</h2>
+<p>Upload your completed practice packet to Canvas, or hand it in on paper at the exam.</p>
+{% endif %}
+
+<h2 id="solutions">Solutions</h2>
+{% if assessment.solutionsLink %}
+<p>{% if assessment.isPractice %}Try the questions yourself before checking the solutions.{% else %}Use the solutions to review your work after the exam.{% endif %}</p>
+<div class="alert alert-info">
+  <a href="{{ assessment.solutionsLink }}">Open {{ assessment.title }} Solutions</a>
+</div>
+{% else %}
+<p class="text-muted">Solutions have not been posted yet.</p>
+{% endif %}
+
+<p>{% if assessment.relatedSlug %}<a href="{{ assessment.relatedSlug }}.html">{% if assessment.isPractice %}Exam{% else %}Practice Packet{% endif %} {{ assessment.number }}</a> &middot; {% endif %}<a href="index.html#schedule">Back to the course schedule</a></p>

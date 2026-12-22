@@ -2,7 +2,6 @@ const markdownIt = require("markdown-it");
 const markdownItAnchor = require("markdown-it-anchor");
 const markdownItFootnote = require("markdown-it-footnote");
 
-const { lectureIdFor } = require("./lib/lectureId.js");
 
 module.exports = function(eleventyConfig) {
   // Footer copyright year: the year the site was built
@@ -157,6 +156,9 @@ module.exports = function(eleventyConfig) {
         }
       }
     }
+
+    // Nothing with a time yet: the course hasn't said when class or office hours are
+    if (globalMaxEnd === 0) return '<p class="oh-calendar-empty">Class and office hours: TBA</p>';
 
     // Calculate time range - round to hour boundaries
     const startHour = Math.floor(globalMinStart / 60);
@@ -471,92 +473,6 @@ module.exports = function(eleventyConfig) {
     return html;
   });
 
-  // startswith filter - check if string starts with prefix
-  eleventyConfig.addFilter("startswith", function(str, prefix) {
-    if (!str || !prefix) return false;
-    return String(str).startsWith(prefix);
-  });
-
-  // lecture_id_for - convert topic name to lecture ID (lib/lectureId.js, shared with the resources warning)
-  eleventyConfig.addFilter("lectureIdFor", lectureIdFor);
-
-  // find_assignment_resource - find resource for an assignment
-  eleventyConfig.addFilter("findAssignmentResource", function(resourcesMap, assignmentName, lectureId = '') {
-    if (!resourcesMap || typeof resourcesMap !== 'object') return null;
-
-    const targetName = (assignmentName || '').trim().toLowerCase();
-    if (!targetName) return null;
-
-    const preferredKeywords = [
-      'assignment', 'homework', 'project', 'exam', 'quiz', 'practice', 'solution'
-    ];
-
-    // Build candidate IDs
-    const candidateIds = [];
-    if (lectureId) candidateIds.push(lectureId);
-    const slug = lectureIdFor(assignmentName);
-    if (slug && !candidateIds.includes(slug)) candidateIds.push(slug);
-    if (!candidateIds.includes('lec-assignments')) candidateIds.push('lec-assignments');
-
-    // Search function
-    const searchResources = (ids, keywords = null) => {
-      for (const lid of ids) {
-        if (!lid) continue;
-        const resources = resourcesMap[lid] || [];
-        for (const resource of resources) {
-          const resName = (resource.name || '').trim().toLowerCase();
-          if (resName !== targetName) continue;
-          if (keywords) {
-            const rtype = (resource.type || '').trim().toLowerCase();
-            if (!rtype) continue;
-            if (!keywords.some(k => rtype.includes(k))) continue;
-          }
-          return resource;
-        }
-      }
-      return null;
-    };
-
-    // Try with preferred keywords first
-    let result = searchResources(candidateIds, preferredKeywords);
-    if (result) return result;
-
-    // Try without keywords
-    result = searchResources(candidateIds);
-    if (result) return result;
-
-    // Fallback: search all resources
-    const allKeys = Object.keys(resourcesMap);
-    if (!allKeys.includes('lec-assignments')) allKeys.push('lec-assignments');
-
-    result = searchResources(allKeys, preferredKeywords);
-    if (result) return result;
-
-    return searchResources(allKeys);
-  });
-
-  // findAssignmentBranches - return resources whose name starts with
-  // `${assignmentName} ` (e.g. "Lab 05 RAG", "Lab 05 Agent"), so an assignment
-  // page can render its primary notebook plus optional branch notebooks.
-  eleventyConfig.addFilter("findAssignmentBranches", function(resourcesMap, assignmentName) {
-    if (!resourcesMap || typeof resourcesMap !== 'object') return [];
-    const target = (assignmentName || '').trim();
-    if (!target) return [];
-    const prefix = `${target.toLowerCase()} `;
-    const out = [];
-    for (const items of Object.values(resourcesMap)) {
-      if (!Array.isArray(items)) continue;
-      for (const r of items) {
-        const rn = (r.name || '').trim().toLowerCase();
-        if (!rn.startsWith(prefix)) continue;
-        out.push(r);
-      }
-    }
-    // Stable sort by display name so the order on the page is deterministic.
-    out.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
-    return out;
-  });
-
   // Get day abbreviation
   eleventyConfig.addFilter("dayAbbrev", function(day) {
     const abbrevs = {
@@ -589,38 +505,6 @@ module.exports = function(eleventyConfig) {
     const term = semesterInfo.Term || '';
     const year = semesterInfo.Year || '';
     return term.substring(0, 2).toLowerCase() + year.slice(-2);
-  });
-
-  // Make assignment ID from name (lowercase, spaces to underscores)
-  eleventyConfig.addFilter("assignmentId", function(name) {
-    if (!name) return '';
-    return name.toLowerCase().split(' ').join('_');
-  });
-
-  // Get assignment label class based on type
-  eleventyConfig.addFilter("assignmentLabel", function(assignmentId) {
-    if (!assignmentId) return 'caution';
-    const id = assignmentId.toLowerCase();
-    if (id.includes('solutions')) return 'success';
-    if (id.startsWith('reading')) return 'primary';
-    if (id.startsWith('lab_')) return 'info';
-    if (id.includes('practice')) return 'success';
-    if (id.includes('exam')) return 'danger';
-    if (id.includes('primer')) return 'success';
-    return 'caution';
-  });
-
-  // Check if topic is cancelled
-  eleventyConfig.addFilter("isCancelled", function(topic, cancelledDays) {
-    if (!topic) return false;
-    if (topic === 'Office Hours' || topic.startsWith('Cancelled')) return true;
-    if (!cancelledDays || !Array.isArray(cancelledDays)) return false;
-
-    const topicLower = topic.toLowerCase();
-    return cancelledDays.some(cancelled =>
-      topicLower.includes(cancelled.toLowerCase()) ||
-      cancelled.toLowerCase().includes(topicLower)
-    );
   });
 
   // ===== PASSTHROUGH COPY =====

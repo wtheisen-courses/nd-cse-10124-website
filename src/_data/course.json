@@ -1,0 +1,2396 @@
+{
+ "course": {
+  "id": "cse-10124",
+  "name": "CSE 10124 · Building ChatGPT",
+  "title": "BaLLM: Building a(nother) Large Language Model",
+  "short": "BaLLM",
+  "term": {
+   "id": "sp27",
+   "name": "Spring 2027",
+   "start": "2027-01-11",
+   "end": "2027-05-07"
+  },
+  "meets": {
+   "days": "MWF"
+  },
+  "site": "https://10124.williamtheisen.com"
+ },
+ "staff": [],
+ "sections": [
+  {
+   "name": "Unit 01: Pre-training",
+   "unit": 1,
+   "days": [
+    {
+     "date": "2027-01-11",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Syllabus"
+    },
+    {
+     "date": "2027-01-13",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-hdd",
+     "title": "High Dimensional Data"
+    },
+    {
+     "date": "2027-01-15",
+     "weekday": "Fri",
+     "kind": "event",
+     "title": "Programming Day 01: Linear Transformations"
+    },
+    {
+     "date": "2027-01-17",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "hw-01"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "weekday": "Mon",
+     "kind": "off",
+     "title": "MLK Day"
+    },
+    {
+     "date": "2027-01-20",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-loss",
+     "title": "Loss Functions"
+    },
+    {
+     "date": "2027-01-22",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-optim",
+     "title": "Optimization"
+    },
+    {
+     "date": "2027-01-25",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Programming Day 02: Neural Networks"
+    },
+    {
+     "date": "2027-01-27",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-tokenization",
+     "title": "Tokenization"
+    },
+    {
+     "date": "2027-01-29",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-bpe",
+     "title": "BPE Tokenization"
+    },
+    {
+     "date": "2027-01-31",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "hw-02"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Programming Day 03: GPT4 Tokenizer"
+    },
+    {
+     "date": "2027-02-03",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-embeddings",
+     "title": "Text Embeddings"
+    },
+    {
+     "date": "2027-02-05",
+     "weekday": "Fri",
+     "kind": "event",
+     "title": "Anthropic Guest Lecture"
+    },
+    {
+     "date": "2027-02-07",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "lab-01"
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Programming Day 04: Embedding Layer"
+    },
+    {
+     "date": "2027-02-10",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-rnn",
+     "title": "Recurrent Neural Networks"
+    },
+    {
+     "date": "2027-02-12",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-attention",
+     "title": "Self-Attention"
+    },
+    {
+     "date": "2027-02-14",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "hw-03"
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Programming Day 05: Self-Attention"
+    },
+    {
+     "date": "2027-02-17",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-mha",
+     "title": "Multi-Head Attention"
+    },
+    {
+     "date": "2027-02-19",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-attnvar",
+     "title": "Attention Variants"
+    },
+    {
+     "date": "2027-02-21",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "lab-02",
+      "hw-04"
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Programming Day 06: Multi-Head Attention"
+    },
+    {
+     "date": "2027-02-24",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-moe",
+     "title": "Mixture of Experts"
+    },
+    {
+     "date": "2027-02-26",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-blocks",
+     "title": "Transformer Blocks"
+    },
+    {
+     "date": "2027-02-28",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "hw-05"
+     ]
+    },
+    {
+     "date": "2027-03-01",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Meta Guest Lecture"
+    },
+    {
+     "date": "2027-03-03",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-irishqwen",
+     "title": "Building irishQwen"
+    },
+    {
+     "date": "2027-03-05",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-irishqwen",
+     "title": "Building irishQwen"
+    },
+    {
+     "date": "2027-03-07",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "hw-06"
+     ]
+    },
+    {
+     "date": "2027-03-08",
+     "weekday": "Mon",
+     "kind": "off",
+     "title": "Spring Break"
+    },
+    {
+     "date": "2027-03-10",
+     "weekday": "Wed",
+     "kind": "off",
+     "title": "Spring Break"
+    },
+    {
+     "date": "2027-03-12",
+     "weekday": "Fri",
+     "kind": "off",
+     "title": "Spring Break"
+    },
+    {
+     "date": "2027-03-15",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "ballm-irishqwen",
+     "title": "Building irishQwen"
+    },
+    {
+     "date": "2027-03-17",
+     "weekday": "Wed",
+     "kind": "event",
+     "title": "Review 01"
+    },
+    {
+     "date": "2027-03-19",
+     "weekday": "Fri",
+     "kind": "event",
+     "title": "Review 01"
+    },
+    {
+     "date": "2027-03-22",
+     "weekday": "Mon",
+     "kind": "exam",
+     "title": "Exam 01",
+     "due": [
+      "packet-01"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 02: Post Training",
+   "unit": 2,
+   "days": [
+    {
+     "date": "2027-03-24",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-evals",
+     "title": "Evaluating LLMs"
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Fri",
+     "kind": "off",
+     "title": "Good Friday"
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Mon",
+     "kind": "off",
+     "title": "Easter Monday"
+    },
+    {
+     "date": "2027-03-31",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-sft",
+     "title": "Supervised Fine-Tuning"
+    },
+    {
+     "date": "2027-04-02",
+     "weekday": "Fri",
+     "kind": "event",
+     "title": "Programming Day 09: Supervised Fine-Tuning"
+    },
+    {
+     "date": "2027-04-05",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "ballm-rlhf",
+     "title": "RLHF"
+    },
+    {
+     "date": "2027-04-06",
+     "weekday": "Tue",
+     "kind": "due",
+     "due": [
+      "lab-03",
+      "hw-07"
+     ]
+    },
+    {
+     "date": "2027-04-07",
+     "weekday": "Wed",
+     "kind": "event",
+     "title": "Environment Engineering Activity"
+    },
+    {
+     "date": "2027-04-09",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-rag-lora",
+     "title": "RAG, LoRA, and Distillation"
+    },
+    {
+     "date": "2027-04-11",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "hw-08"
+     ]
+    },
+    {
+     "date": "2027-04-12",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "ballm-reasoning",
+     "title": "Reasoning Models"
+    },
+    {
+     "date": "2027-04-14",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-harness",
+     "title": "Harness Engineering"
+    },
+    {
+     "date": "2027-04-16",
+     "weekday": "Fri",
+     "kind": "event",
+     "title": "NSA Guest Lecture"
+    },
+    {
+     "date": "2027-04-18",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "lab-04",
+      "hw-09"
+     ]
+    },
+    {
+     "date": "2027-04-19",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "ballm-env",
+     "title": "Environment Engineering"
+    },
+    {
+     "date": "2027-04-21",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-current-events-01",
+     "title": "Current Events Discussion 01"
+    },
+    {
+     "date": "2027-04-23",
+     "weekday": "Fri",
+     "kind": "lecture",
+     "topic": "ballm-current-events-discussion-02",
+     "title": "Current Events Discussion 02"
+    },
+    {
+     "date": "2027-04-25",
+     "weekday": "Sun",
+     "kind": "due",
+     "due": [
+      "hw-10"
+     ]
+    },
+    {
+     "date": "2027-04-26",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "ballm-review-02-1",
+     "title": "Review 02-1"
+    },
+    {
+     "date": "2027-04-28",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ballm-review-02-02",
+     "title": "Review 02-02"
+    },
+    {
+     "date": "2027-04-30",
+     "weekday": "Fri",
+     "kind": "exam",
+     "title": "Exam 02",
+     "due": [
+      "lab-05",
+      "packet-02"
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": {
+  "ballm-hdd": {
+   "title": "High Dimensional Data",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/hdd/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/hdd/ballm-hdd-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "change-of-basis-3b1b",
+     "title": "Change of basis (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/P2LTAUO1TdA?si=_LYorIANS2mY25B1",
+     "topics": [
+      "linear-algebra"
+     ]
+    },
+    {
+     "id": "linear-combinations-span-and-basis-vectors-3b1b",
+     "title": "Linear combinations, span, and basis vectors (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/k7RM-ot2NWY?si=5-RXTonKy4bsdQJ_",
+     "topics": [
+      "linear-algebra"
+     ]
+    },
+    {
+     "id": "linear-transformations-and-matrices-3b1b",
+     "title": "Linear transformations and matrices (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/kYB8IZa5AuE?si=UDgseroieWUz7OS1",
+     "topics": [
+      "linear-algebra"
+     ]
+    },
+    {
+     "id": "matrix-multiplication-as-composition-3b1b",
+     "title": "Matrix multiplication as composition (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/XkY2DOUCWMU?si=6osm_IT3gbkeyI4r",
+     "topics": [
+      "linear-algebra"
+     ]
+    },
+    {
+     "id": "non-square-matrices-as-transformations-between-dimensions-3b",
+     "title": "Non-square matrices as transformations between dimensions (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/v8VSDg_WQlA?si=jyTdJcSktfweiDGm",
+     "topics": [
+      "linear-algebra"
+     ]
+    },
+    {
+     "id": "three-dimensional-linear-transformations-3b1b",
+     "title": "Three-dimensional linear transformations (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/rHLEWRxRGiM?si=SOsGv1pP1Fqq3G9k",
+     "topics": [
+      "linear-algebra"
+     ]
+    },
+    {
+     "id": "vectors-3b1b",
+     "title": "Vectors (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/fNk_zzaMoSs?si=enpJkvORWOiJ_Xip",
+     "topics": [
+      "linear-algebra"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/ZTt9gsGcdDo?si=WPN9Vxtbm_94C-nq",
+     "topics": [
+      "linear-algebra",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "pytorch-statquest",
+     "title": "pytorch (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/FHdlXe1bSe4?si=jrQBr_XpoS7moqoO",
+     "topics": [
+      "linear-algebra",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "one-hot-zhou",
+     "title": "One-hot (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/one-hot/",
+     "topics": [
+      "high-dimensional-data",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "programming-day-01-slides",
+     "title": "Programming Day 01 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/1LjjDJNxDCRWOxcpmriCR_Q0FAL8S-covG1DtWRMKlzE/edit?usp=sharing"
+    },
+    {
+     "id": "programming-day-01-notebook",
+     "title": "Programming Day 01 Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1nCFoAh0750m5-3z5Mp0DTayl7-DoEYRn?usp=sharing"
+    }
+   ]
+  },
+  "ballm-loss": {
+   "title": "Loss Functions",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/loss/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/loss/ballm-loss-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "a-gentle-introduction-to-cross-entropy-for-machine-learning",
+     "title": "A Gentle Introduction to Cross-Entropy for Machine Learning",
+     "kind": "blogpost",
+     "link": "https://machinelearningmastery.com/cross-entropy-for-machine-learning/",
+     "topics": [
+      "logistic-regression",
+      "loss-functions"
+     ]
+    },
+    {
+     "id": "loss-functions-raschka",
+     "title": "Loss Functions (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2022/losses-learned-part1.html",
+     "topics": [
+      "loss-functions",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "notebook",
+     "title": "Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1LW19IienDdWtEZrPAGKQ9AL0yb2gSLDr?usp=sharing"
+    }
+   ]
+  },
+  "ballm-optim": {
+   "title": "Optimization",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/optim/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/optim/ballm-optim-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "l1-regularization-statquest",
+     "title": "L1 Regularization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/NGf0voTMlcs?si=QACQkO-8Msm95saj",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "l2-regularization-statquest",
+     "title": "L2 Regularization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Q81RR3yKn30?si=tMvAc1m9RHe7WYgH",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "gradient-descent-statquest",
+     "title": "Gradient Descent (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/sDv4f4s2SB8?si=TrI_ge8kywlfgmrv",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "but-what-is-a-neural-network-deep-learning-chapter-1",
+     "title": "But what is a neural network? | Deep learning chapter 1",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "topics": [
+      "neural-networks"
+     ],
+     "primary": true
+    },
+    {
+     "id": "cornell-cs4780-3",
+     "title": "Cornell CS4780",
+     "kind": "reading",
+     "link": "https://youtu.be/_21o_ylL0q4?si=ee6JJ2WxAvA9hfyr",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "d2l-chapter-3-1",
+     "title": "D2L - Chapter 3.1",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_linear-regression/linear-regression.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "fca-sections-7-3-2-first-few-paragraphs-and-7-4-2",
+     "title": "FCA - Sections 7.3.2 (First few paragraphs) and 7.4.2",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch7.S3.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "harvard-cs50",
+     "title": "Harvard CS50",
+     "kind": "reading",
+     "link": "https://youtu.be/-g0iJjnO2_w?si=jNuQG0o83uKw0qbR&t=2371",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "islp-chapter-3",
+     "title": "ISLP - Chapter 3",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "pml-sections-7-5-8-1-3-chapter-11",
+     "title": "PML - Sections 7.5, 8.1.3, Chapter 11",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "stanford-cs221",
+     "title": "Stanford CS221",
+     "kind": "reading",
+     "link": "https://www.youtube.com/watch?v=nEWNNt2KmfQ&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=5",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "uml-chapter-9-2",
+     "title": "UML - Chapter 9.2",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "d2l-sections-5-1-and-5-2",
+     "title": "D2L - Sections 5.1 and 5.2",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_multilayer-perceptrons/index.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "fca-section-8-1-until-8-1-1",
+     "title": "FCA - Section 8.1 (Until 8.1.1)",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "islp-sections-10-1-10-2",
+     "title": "ISLP - Sections 10.1, 10.2",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "neural-networks-hdm",
+     "title": "Neural Networks (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/neuralnetworks/01NeuralNets.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "pml-section-13-2",
+     "title": "PML - Section 13.2",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "uml-sections-20-1-20-5",
+     "title": "UML - Sections 20.1 - 20.5",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "mit-6-034-2",
+     "title": "MIT 6.034",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=uXt8qF2Zzfo",
+     "topics": [
+      "backpropagation",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "sgd-statquest",
+     "title": "SGD (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/vMh0zPT0tLI?si=V4gwCG8HGbcQ6kX7",
+     "topics": [
+      "backpropagation",
+      "optimization"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/ZTt9gsGcdDo?si=WPN9Vxtbm_94C-nq",
+     "topics": [
+      "linear-algebra",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "pytorch-statquest",
+     "title": "pytorch (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/FHdlXe1bSe4?si=jrQBr_XpoS7moqoO",
+     "topics": [
+      "linear-algebra",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "l1-vs-l2-visualization-statquest",
+     "title": "L1 vs. L2 Visualization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Xm2C_gTAl8c?si=MovbjzS6Cf-PN70-",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "gradient-descent-3b1b",
+     "title": "Gradient Descent (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/IHZwWFHWa-w?si=Kn21ycaonExUo5Br",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ]
+    },
+    {
+     "id": "but-what-is-a-neural-network-3b1b",
+     "title": "But what is a neural network? (3b1b)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "harvard-cs50-0-00-16-00",
+     "title": "Harvard CS50 (0:00 - 16:00)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "neural-networks-statquest",
+     "title": "Neural Networks (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/CqOfi41LfDw?si=uc3frgwCzGIqxuQN",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "stanford-cs221-2",
+     "title": "Stanford CS221",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=pnKXgBHuN58&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=11",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "one-hot-zhou",
+     "title": "One-hot (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/one-hot/",
+     "topics": [
+      "high-dimensional-data",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "loss-functions-raschka",
+     "title": "Loss Functions (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2022/losses-learned-part1.html",
+     "topics": [
+      "loss-functions",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "neural-networks-zhou",
+     "title": "Neural Networks (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/intro-to-neural-networks/",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "softmax-zhou",
+     "title": "Softmax (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/softmax/",
+     "topics": [
+      "neural-networks",
+      "optimization"
+     ]
+    },
+    {
+     "id": "1970-ridge-regression-biased-estimation-for-nonorthogonal-pr",
+     "title": "(1970) Ridge Regression - Biased Estimation for Nonorthogonal Problems (Hoerl and Kennard)",
+     "kind": "paper",
+     "link": "https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "1996-regression-shrinkage-and-selection-via-the-lasso-tibshi",
+     "title": "(1996) Regression Shrinkage and Selection via the Lasso (Tibshirani)",
+     "kind": "paper",
+     "link": "https://www.jstor.org/stable/2346178?seq=1",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "visualizing-gradient-descent",
+     "title": "Visualizing Gradient Descent",
+     "kind": "notebook",
+     "link": "https://www.kaggle.com/code/christianwittmann/visualizing-gradient-descent-in-3d",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ]
+    },
+    {
+     "id": "mlp-from-scratch-rasbt",
+     "title": "MLP from scratch (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch11/ch11.ipynb",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "programming-day-02-notebook",
+     "title": "Programming Day 02 Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1WA1XMFVOzbo49i6I40jHaQq0_ND8S7wo?usp=sharing"
+    },
+    {
+     "id": "programming-day-02-slides",
+     "title": "Programming Day 02 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/1uNVe_WqBvEh1YxdhHZhSl4es8FTDB2aG3H1mcqFxNZ4/edit?usp=sharing"
+    },
+    {
+     "id": "ffn-vs-cnn-notebook",
+     "title": "FFN vs. CNN Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1dwKcC6USyOq7_jJ5JA_NaVjmloxcPv3Y?usp=sharing"
+    }
+   ]
+  },
+  "ballm-tokenization": {
+   "title": "Tokenization",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/tokenization/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/tokenization/ballm-tokenization-chapter-slides-notes.pdf"
+   },
+   "resources": []
+  },
+  "ballm-bpe": {
+   "title": "BPE Tokenization",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/bpe/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/bpe/ballm-bpe-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "openai-tokenizer",
+     "title": "OpenAI Tokenizer",
+     "kind": "reading",
+     "link": "https://platform.openai.com/tokenizer",
+     "topics": [
+      "tokenization"
+     ]
+    },
+    {
+     "id": "let-s-build-the-gpt-tokenizer",
+     "title": "Let's build the GPT Tokenizer",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=zduSFxRajkE",
+     "topics": [
+      "tokenization"
+     ]
+    },
+    {
+     "id": "byte-pair-encoding-tokenization",
+     "title": "Byte-Pair Encoding Tokenization",
+     "kind": "blogpost",
+     "link": "https://huggingface.co/learn/llm-course/en/chapter6/5",
+     "topics": [
+      "tokenization"
+     ]
+    },
+    {
+     "id": "implementing-a-byte-pair-encoding-bpe-tokenizer-from-scratch",
+     "title": "Implementing A Byte Pair Encoding (BPE) Tokenizer From Scratch",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2025/bpe-from-scratch.html",
+     "topics": [
+      "tokenization"
+     ]
+    },
+    {
+     "id": "karpathy-minbpe",
+     "title": "karpathy/minbpe",
+     "kind": "notebook",
+     "link": "https://github.com/karpathy/minbpe",
+     "topics": [
+      "tokenization"
+     ]
+    },
+    {
+     "id": "llama-3-8b-tokenizer-json",
+     "title": "llama-3-8b tokenizer.json",
+     "kind": "notebook",
+     "link": "https://huggingface.co/unsloth/llama-3-8b/raw/main/tokenizer.json",
+     "topics": [
+      "tokenization"
+     ]
+    },
+    {
+     "id": "notebook",
+     "title": "Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1RVsAiPxwNZG5BqF0vakxXEBLhggllnfT?usp=sharing"
+    },
+    {
+     "id": "programming-day-03-notebook",
+     "title": "Programming Day 03 Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1U9kOsr4Ws9Ermuv1-UR-nATpaNP_g-Rb?usp=sharing"
+    },
+    {
+     "id": "programming-day-03-slides",
+     "title": "Programming Day 03 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/14l1gJnM0OY-n_Ru8luJL6tvFedtBrYg2yTvGsAFI97o/edit?usp=sharing"
+    }
+   ]
+  },
+  "ballm-embeddings": {
+   "title": "Text Embeddings",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/embeddings/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/embeddings/ballm-embeddings-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "word-embeddings-olah",
+     "title": "Word Embeddings (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2014-07-NLP-RNNs-Representations/",
+     "topics": [
+      "rnn",
+      "word-embeddings"
+     ]
+    },
+    {
+     "id": "notebook",
+     "title": "Notebook",
+     "kind": "notebook",
+     "link": "https://drive.google.com/file/d/14bbXrCvHKU1tbilFw4-yIVLGwILpGu4H/view?usp=sharing"
+    },
+    {
+     "id": "programming-day-04-notebook",
+     "title": "Programming Day 04 Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1H_EEZUw4QyHNWThJ3por0jPElNH_VnbK?usp=sharing"
+    },
+    {
+     "id": "programming-day-04-slides",
+     "title": "Programming Day 04 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/1XlAwTUY0Iai8rPNIzTonIHjW7yykTR-HRz71Yd2hUfk/edit?usp=sharing"
+    }
+   ]
+  },
+  "ballm-rnn": {
+   "title": "Recurrent Neural Networks",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/rnn/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/rnn/ballm-rnn-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "rnns-statquest",
+     "title": "RNNs (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/AsNTP8Kwu80?si=Dm7SlTxtLYedMi7R",
+     "topics": [
+      "rnn"
+     ],
+     "primary": true
+    },
+    {
+     "id": "d2l-chapters-9-and-10",
+     "title": "D2L - Chapters 9 and 10",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_recurrent-neural-networks/index.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-until-8-5-4",
+     "title": "FCA - Section 8.5 until 8.5.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "islp-section-10-5",
+     "title": "ISLP - Section 10.5",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "pml-section-15-2",
+     "title": "PML - Section 15.2",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-cheatsheet-stanford",
+     "title": "RNN Cheatsheet (Stanford)",
+     "kind": "reading",
+     "link": "https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-hdm",
+     "title": "RNN (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/neuralnetworks/02RecurrentNeuralNetworks.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "lstms-statquest",
+     "title": "LSTMs (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/YCzL96nL7j0?si=cy5A4boGNLkMu6os",
+     "topics": [
+      "bptt",
+      "rnn"
+     ]
+    },
+    {
+     "id": "harvard-cs50-1-27-00-end",
+     "title": "Harvard CS50 (1:27:00 - end)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "lstms-olah",
+     "title": "LSTMs (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+     "topics": [
+      "bptt",
+      "rnn"
+     ]
+    },
+    {
+     "id": "bow-zhou",
+     "title": "BoW (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/bag-of-words/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-stock-prices-lilian",
+     "title": "RNN Stock Prices (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2017-07-08-stock-rnn-part-1/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnns-karpathy",
+     "title": "RNNs (Karpathy)",
+     "kind": "blogpost",
+     "link": "https://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnns-zhou",
+     "title": "RNNs (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/intro-to-rnns/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "word-embeddings-lilian",
+     "title": "Word Embeddings (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2017-10-15-word-embedding/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "word-embeddings-olah",
+     "title": "Word Embeddings (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2014-07-NLP-RNNs-Representations/",
+     "topics": [
+      "rnn",
+      "word-embeddings"
+     ]
+    },
+    {
+     "id": "neural-machine-translation-by-jointly-learning-to-align-and-",
+     "title": "Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1409.0473",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-part-1-rasbt",
+     "title": "RNN Part 1 (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch15/ch15_part1.ipynb",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-part-2-rasbt",
+     "title": "RNN Part 2 (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch15/ch15_part2.ipynb",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "character-level-lstm",
+     "title": "Character-Level LSTM",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1soMewNR1oVJvznbfa6oI1PUnKeblZdRc?usp=sharing"
+    }
+   ]
+  },
+  "ballm-attention": {
+   "title": "Self-Attention",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/attention/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/attention/ballm-attention-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "attention-in-transformers-step-by-step",
+     "title": "Attention in transformers, step-by-step",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "transformers-the-tech-behind-llms",
+     "title": "Transformers, the tech behind LLMs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "multi-head-attention-mechanism",
+     "title": "Multi-Head Attention Mechanism",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/nlp/multi-head-attention-mechanism/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "attention-hdm",
+     "title": "Attention (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/transformer/attention.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "d2l-sections-11-1-through-11-6",
+     "title": "D2L - Sections 11.1 through 11.6",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-4",
+     "title": "FCA - Section 8.5.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "pml-section-15-4",
+     "title": "PML - Section 15.4",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-statquest",
+     "title": "Attention (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/PSs6nxngL6k?si=gfuV6LQqtS0jDxQc",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "harvard-cs50-35-40-54-15",
+     "title": "Harvard CS50 (35:40 - 54:15)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest-2",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/KphmOJnLAdI?si=dkXEgyn5ImhMdDnD",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-neural-networks-chatgpt-s-foundation-clearly-exp",
+     "title": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!! (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/zxQyTK8quyY?si=RmuILpPXyn2Ne-kY",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "a-visual-guide-to-attention-variants-in-modern-llms",
+     "title": "A Visual Guide to Attention Variants in Modern LLMs",
+     "kind": "blogpost",
+     "link": "https://magazine.sebastianraschka.com/p/visual-attention-variants",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "transformers-explained-visually-part-3-multi-head-attention-",
+     "title": "Transformers Explained Visually (Part 3): Multi-head Attention, deep dive",
+     "kind": "blogpost",
+     "link": "https://towardsdatascience.com/transformers-explained-visually-part-3-multi-head-attention-deep-dive-1c1ff1024853/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "annotated-transformer-harvard",
+     "title": "Annotated Transformer (Harvard)",
+     "kind": "blogpost",
+     "link": "http://nlp.seas.harvard.edu/annotated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-lilian",
+     "title": "Attention (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "illustrated-transformer-alammar",
+     "title": "Illustrated Transformer (Alammar)",
+     "kind": "blogpost",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "programming-self-attention-raschka",
+     "title": "Programming Self-Attention (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformers-lilian",
+     "title": "Transformers (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-is-all-you-need-vaswani-et-al",
+     "title": "Attention is All You Need (Vaswani et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/abs/1706.03762",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "bert-pre-training-of-deep-bidirectional-transformers-for-lan",
+     "title": "BERT Pre-training of Deep Bidirectional Transformers for Language Understanding (Devlin et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1810.04805",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "improving-language-understanding-by-generative-pre-training-",
+     "title": "Improving Language Understanding by Generative Pre-Training (Radford et al.)",
+     "kind": "paper",
+     "link": "https://gwern.net/doc/www/s3-us-west-2.amazonaws.com/d73fdc5ffa8627bce44dcda2fc012da638ffb158.pdf",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-family-tree-amatriain-et-al",
+     "title": "Transformer Family Tree (Amatriain et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/2302.07730",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-rasbt",
+     "title": "Attention (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch16/ch16-part1-self-attention.ipynb",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "simple-self-attention",
+     "title": "Simple Self-Attention",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1zrnOd6wE57gefw9VJMFDD_9LTzeng9D8?usp=sharing"
+    },
+    {
+     "id": "programming-day-05-notebook",
+     "title": "Programming Day 05 Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1PBH1D1TgJRcXstkjXKELBIWrPJH2NvvB?usp=sharing"
+    },
+    {
+     "id": "programming-day-05-slides",
+     "title": "Programming Day 05 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/1VfxIqJAEXmwOVqaKqFxzLPw8qRt-FF9A4lLuSLZYFuY/edit?usp=sharing"
+    }
+   ]
+  },
+  "ballm-mha": {
+   "title": "Multi-Head Attention",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/mha/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/mha/ballm-mha-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "attention-in-transformers-step-by-step",
+     "title": "Attention in transformers, step-by-step",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "transformers-the-tech-behind-llms",
+     "title": "Transformers, the tech behind LLMs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "multi-head-attention-mechanism",
+     "title": "Multi-Head Attention Mechanism",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/nlp/multi-head-attention-mechanism/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "attention-hdm",
+     "title": "Attention (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/transformer/attention.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "d2l-sections-11-1-through-11-6",
+     "title": "D2L - Sections 11.1 through 11.6",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-4",
+     "title": "FCA - Section 8.5.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "pml-section-15-4",
+     "title": "PML - Section 15.4",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-statquest",
+     "title": "Attention (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/PSs6nxngL6k?si=gfuV6LQqtS0jDxQc",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "harvard-cs50-35-40-54-15",
+     "title": "Harvard CS50 (35:40 - 54:15)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest-2",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/KphmOJnLAdI?si=dkXEgyn5ImhMdDnD",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-neural-networks-chatgpt-s-foundation-clearly-exp",
+     "title": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!! (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/zxQyTK8quyY?si=RmuILpPXyn2Ne-kY",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "a-visual-guide-to-attention-variants-in-modern-llms",
+     "title": "A Visual Guide to Attention Variants in Modern LLMs",
+     "kind": "blogpost",
+     "link": "https://magazine.sebastianraschka.com/p/visual-attention-variants",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "transformers-explained-visually-part-3-multi-head-attention-",
+     "title": "Transformers Explained Visually (Part 3): Multi-head Attention, deep dive",
+     "kind": "blogpost",
+     "link": "https://towardsdatascience.com/transformers-explained-visually-part-3-multi-head-attention-deep-dive-1c1ff1024853/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "annotated-transformer-harvard",
+     "title": "Annotated Transformer (Harvard)",
+     "kind": "blogpost",
+     "link": "http://nlp.seas.harvard.edu/annotated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-lilian",
+     "title": "Attention (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "illustrated-transformer-alammar",
+     "title": "Illustrated Transformer (Alammar)",
+     "kind": "blogpost",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "programming-self-attention-raschka",
+     "title": "Programming Self-Attention (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformers-lilian",
+     "title": "Transformers (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-is-all-you-need-vaswani-et-al",
+     "title": "Attention is All You Need (Vaswani et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/abs/1706.03762",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "bert-pre-training-of-deep-bidirectional-transformers-for-lan",
+     "title": "BERT Pre-training of Deep Bidirectional Transformers for Language Understanding (Devlin et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1810.04805",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "improving-language-understanding-by-generative-pre-training-",
+     "title": "Improving Language Understanding by Generative Pre-Training (Radford et al.)",
+     "kind": "paper",
+     "link": "https://gwern.net/doc/www/s3-us-west-2.amazonaws.com/d73fdc5ffa8627bce44dcda2fc012da638ffb158.pdf",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-family-tree-amatriain-et-al",
+     "title": "Transformer Family Tree (Amatriain et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/2302.07730",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-rasbt",
+     "title": "Attention (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch16/ch16-part1-self-attention.ipynb",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "programming-day-06-notebook",
+     "title": "Programming Day 06 Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/11HUYVNBAwWNBZrD2UuLZmL7ZF4AIbxtv?usp=sharing"
+    },
+    {
+     "id": "programming-day-06-slides",
+     "title": "Programming Day 06 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/1WAQX_roBCW2vz2CSRo4qxa4EtJpQD7W1rw1zbzN1m9U/edit?usp=sharing"
+    },
+    {
+     "id": "simple-self-attention",
+     "title": "Simple Self-Attention",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1zrnOd6wE57gefw9VJMFDD_9LTzeng9D8?usp=sharing"
+    }
+   ]
+  },
+  "ballm-attnvar": {
+   "title": "Attention Variants",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/attnvar/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/attnvar/ballm-attnvar-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "attention-in-transformers-step-by-step",
+     "title": "Attention in transformers, step-by-step",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "transformers-the-tech-behind-llms",
+     "title": "Transformers, the tech behind LLMs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "multi-head-attention-mechanism",
+     "title": "Multi-Head Attention Mechanism",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/nlp/multi-head-attention-mechanism/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "attention-hdm",
+     "title": "Attention (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/transformer/attention.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "d2l-sections-11-1-through-11-6",
+     "title": "D2L - Sections 11.1 through 11.6",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-4",
+     "title": "FCA - Section 8.5.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "pml-section-15-4",
+     "title": "PML - Section 15.4",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-statquest",
+     "title": "Attention (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/PSs6nxngL6k?si=gfuV6LQqtS0jDxQc",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "harvard-cs50-35-40-54-15",
+     "title": "Harvard CS50 (35:40 - 54:15)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest-2",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/KphmOJnLAdI?si=dkXEgyn5ImhMdDnD",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-neural-networks-chatgpt-s-foundation-clearly-exp",
+     "title": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!! (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/zxQyTK8quyY?si=RmuILpPXyn2Ne-kY",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "a-visual-guide-to-attention-variants-in-modern-llms",
+     "title": "A Visual Guide to Attention Variants in Modern LLMs",
+     "kind": "blogpost",
+     "link": "https://magazine.sebastianraschka.com/p/visual-attention-variants",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "transformers-explained-visually-part-3-multi-head-attention-",
+     "title": "Transformers Explained Visually (Part 3): Multi-head Attention, deep dive",
+     "kind": "blogpost",
+     "link": "https://towardsdatascience.com/transformers-explained-visually-part-3-multi-head-attention-deep-dive-1c1ff1024853/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "annotated-transformer-harvard",
+     "title": "Annotated Transformer (Harvard)",
+     "kind": "blogpost",
+     "link": "http://nlp.seas.harvard.edu/annotated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-lilian",
+     "title": "Attention (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "illustrated-transformer-alammar",
+     "title": "Illustrated Transformer (Alammar)",
+     "kind": "blogpost",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "programming-self-attention-raschka",
+     "title": "Programming Self-Attention (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformers-lilian",
+     "title": "Transformers (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-is-all-you-need-vaswani-et-al",
+     "title": "Attention is All You Need (Vaswani et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/abs/1706.03762",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "bert-pre-training-of-deep-bidirectional-transformers-for-lan",
+     "title": "BERT Pre-training of Deep Bidirectional Transformers for Language Understanding (Devlin et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1810.04805",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "improving-language-understanding-by-generative-pre-training-",
+     "title": "Improving Language Understanding by Generative Pre-Training (Radford et al.)",
+     "kind": "paper",
+     "link": "https://gwern.net/doc/www/s3-us-west-2.amazonaws.com/d73fdc5ffa8627bce44dcda2fc012da638ffb158.pdf",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-family-tree-amatriain-et-al",
+     "title": "Transformer Family Tree (Amatriain et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/2302.07730",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-rasbt",
+     "title": "Attention (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch16/ch16-part1-self-attention.ipynb",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    }
+   ]
+  },
+  "ballm-moe": {
+   "title": "Mixture of Experts",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/moe/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/moe/ballm-moe-chapter-slides-notes.pdf"
+   },
+   "resources": []
+  },
+  "ballm-blocks": {
+   "title": "Transformer Blocks",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/blocks/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/blocks/ballm-blocks-chapter-slides-notes.pdf"
+   },
+   "resources": []
+  },
+  "ballm-irishqwen": {
+   "title": "Building irishQwen",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/irishqwen/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/irishqwen/ballm-irishqwen-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "programming-day-07-1-slides",
+     "title": "Programming Day 07-1 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/1sjOZlMGuquNfnEg8_aQbh2c0xK0zImAQifeFJi9d5rk/edit?usp=sharing"
+    },
+    {
+     "id": "irishqwen-visualization",
+     "title": "irishQwen Visualization",
+     "kind": "reading",
+     "link": "https://ai.williamtheisen.com/irishqwen.html"
+    },
+    {
+     "id": "programming-day-07-2-slides",
+     "title": "Programming Day 07-2 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/14_IHSKYXT-FlB408Qsk4ytO09qC77JXSDfmJFSkxMiM/edit?usp=drivesdk"
+    },
+    {
+     "id": "programming-day-07-3-slides",
+     "title": "Programming Day 07-3 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/18twlC41xZo2OYadbZrFJ6f8vbkWdNV3gJK2hnDq-cQA/edit?usp=sharing"
+    }
+   ]
+  },
+  "ballm-evals": {
+   "title": "Evaluating LLMs",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/evals/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/evals/ballm-evals-chapter-slides-notes.pdf"
+   },
+   "resources": []
+  },
+  "ballm-sft": {
+   "title": "Supervised Fine-Tuning",
+   "unit": 2,
+   "pages": {},
+   "resources": [
+    {
+     "id": "programming-day-09-notebook",
+     "title": "Programming Day 09 Notebook",
+     "kind": "notebook",
+     "link": "https://drive.google.com/file/d/1kMcfh7pQpLSF0v-7N_JJaQ1TA6P2060q/view?usp=sharing"
+    },
+    {
+     "id": "programming-day-09-slides",
+     "title": "Programming Day 09 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/1-xKEoU6rGTcrSXhJ4iYoNs92f7zaBme3TKFYeVogpug/edit?usp=sharing"
+    }
+   ]
+  },
+  "ballm-rlhf": {
+   "title": "RLHF",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  },
+  "ballm-rag-lora": {
+   "title": "RAG, LoRA, and Distillation",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/rag-lora/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/rag-lora/ballm-rag-lora-chapter-slides-notes.pdf",
+    "notebook": "https://colab.research.google.com/github/wtheisen-courses/ai-landing-page/blob/published/ballm/rag-lora/BaLLM_Chapter_2.04_RAG_LoRA_and_Distillation.ipynb"
+   },
+   "resources": [
+    {
+     "id": "programming-day-10-slides",
+     "title": "Programming Day 10 Slides",
+     "kind": "reading",
+     "link": "https://docs.google.com/presentation/d/16h2rKobEWYgExfrqWjTYxvrzMFxOMXOg73VRAUfpbgI/edit?usp=sharing"
+    },
+    {
+     "id": "programming-day-10-book-notebook",
+     "title": "Programming Day 10 Book Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1RP0zVs1W53-vYAykbHHblvivOCagkSpY?usp=sharing"
+    }
+   ]
+  },
+  "ballm-reasoning": {
+   "title": "Reasoning Models",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ballm/reasoning/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ballm/reasoning/ballm-reasoning-chapter-slides-notes.pdf"
+   },
+   "resources": []
+  },
+  "ballm-harness": {
+   "title": "Harness Engineering",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  },
+  "ballm-env": {
+   "title": "Environment Engineering",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  },
+  "ballm-current-events-01": {
+   "title": "Current Events Discussion 01",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  },
+  "ballm-current-events-discussion-02": {
+   "title": "Current Events Discussion 02",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  },
+  "ballm-review-02-1": {
+   "title": "Review 02-1",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  },
+  "ballm-review-02-02": {
+   "title": "Review 02-02",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  }
+ },
+ "assignments": [
+  {
+   "id": "hw-01",
+   "kind": "document",
+   "title": "Homework 01",
+   "points": 5,
+   "due": "2027-01-17",
+   "link": "https://docs.google.com/document/d/1_gWOTEXm4bR6PaLzQxTgEgap6OjxieztXc2sZo_1yjw/copy"
+  },
+  {
+   "id": "hw-02",
+   "kind": "document",
+   "title": "Homework 02",
+   "points": 5,
+   "due": "2027-01-31",
+   "link": "https://docs.google.com/document/d/1eHTDqRj8guxWswoSMjxJ11HjK7kuo-4tc95QS6ZTS8U/copy"
+  },
+  {
+   "id": "hw-03",
+   "kind": "document",
+   "title": "Homework 03",
+   "points": 5,
+   "due": "2027-02-14",
+   "link": "https://docs.google.com/document/d/1xnaEtfs1lBAh5EL9tiopeI2aVRCF319b2FdQ9PEDdbk/copy"
+  },
+  {
+   "id": "hw-04",
+   "kind": "document",
+   "title": "Homework 04",
+   "points": 5,
+   "due": "2027-02-21",
+   "link": "https://docs.google.com/document/d/1D7AqItMUW9PG2NrNdL_b2MOkKaAotYW73GwCrfQPq54/copy"
+  },
+  {
+   "id": "hw-05",
+   "kind": "document",
+   "title": "Homework 05",
+   "points": 5,
+   "due": "2027-02-28",
+   "link": "https://docs.google.com/document/d/1ywVIdaagxD-1GSWxyxmCUH4lJAmdVeqKV8iKRTw21yE/copy"
+  },
+  {
+   "id": "hw-06",
+   "kind": "document",
+   "title": "Homework 06",
+   "points": 5,
+   "due": "2027-03-07",
+   "link": "https://docs.google.com/document/d/1u-EjkJt-sFTYx7l-AI72J002FrpiodohwE1iy0cMUcQ/copy"
+  },
+  {
+   "id": "hw-07",
+   "kind": "document",
+   "title": "Homework 07",
+   "points": 5,
+   "due": "2027-04-06",
+   "link": "https://docs.google.com/document/d/1Zo7Mm3nb293SjLCbiOfW_oOTgYVuxMj5cF2hpz2xmYg/copy"
+  },
+  {
+   "id": "hw-08",
+   "kind": "document",
+   "title": "Homework 08",
+   "points": 5,
+   "due": "2027-04-11",
+   "link": "https://docs.google.com/document/d/1ZKM29OLpqdlRWTPWHza7rUJLoqN57Kdeqtma95Dqz5w/copy"
+  },
+  {
+   "id": "hw-09",
+   "kind": "document",
+   "title": "Homework 09",
+   "points": 5,
+   "due": "2027-04-18",
+   "link": "https://docs.google.com/document/d/1VTE2M_yXYBcoN0oPRMhVCU-tYju-e8Cdgr1EnKsbp1k/copy"
+  },
+  {
+   "id": "hw-10",
+   "kind": "document",
+   "title": "Homework 10",
+   "points": 5,
+   "due": "2027-04-25"
+  },
+  {
+   "id": "lab-01",
+   "kind": "notebook",
+   "title": "Lab 01 - Learning from Numbers with MNIST",
+   "points": 10,
+   "due": "2027-02-07",
+   "link": "https://colab.research.google.com/drive/10Jrq9dUWoNK8auJOEUDBilITkx7vnYhM?usp=sharing"
+  },
+  {
+   "id": "lab-02",
+   "kind": "notebook",
+   "title": "Lab 02 - From Text to Model Inputs",
+   "points": 10,
+   "due": "2027-02-21",
+   "link": "https://colab.research.google.com/drive/1cOsmHRFEmJwluSMSnX5bQ3sKkpvTJ70r?usp=sharing"
+  },
+  {
+   "id": "lab-03",
+   "kind": "notebook",
+   "title": "Lab 03 - The irishQwen Transformer Block",
+   "points": 10,
+   "due": "2027-04-06",
+   "link": "https://colab.research.google.com/drive/1TrO5DI5AjxsXTUUVJRkQTEzgwvXvGsnm?usp=sharing"
+  },
+  {
+   "id": "lab-04",
+   "kind": "notebook",
+   "title": "Lab 04 - Supervised Fine-Tuning and Efficient Updates",
+   "points": 10,
+   "due": "2027-04-18",
+   "link": "https://colab.research.google.com/drive/1N3_2i_dN9T_10Cj2fPdzoa42q6qBBWEC?usp=sharing"
+  },
+  {
+   "id": "lab-05",
+   "kind": "notebook",
+   "title": "Lab 05 - Practice Packet 02 Study Assistant",
+   "points": 10,
+   "due": "2027-04-30",
+   "link": "https://colab.research.google.com/drive/128tzlgLGJ83z-VY43gJt5DY-A6M2ESzz?usp=sharing"
+  },
+  {
+   "id": "packet-01",
+   "kind": "packet",
+   "title": "Practice Packet 01",
+   "due": "2027-03-22",
+   "link": "https://docs.google.com/document/d/1UZAJwr-iqAFDbqK2NJHTTctP5ivvnJmO11mPo-rhKg4/edit?usp=sharing"
+  },
+  {
+   "id": "packet-02",
+   "kind": "packet",
+   "title": "Practice Packet 02",
+   "due": "2027-04-30",
+   "link": "https://docs.google.com/document/d/1tNfbVND8Cpmgp4cRAGi6xgOdnWAwa40x1kXqPC6Wf_w/edit?usp=sharing"
+  }
+ ],
+ "exams": [
+  {
+   "name": "Exam 01",
+   "date": "2027-03-22",
+   "topics": [
+    "ballm-hdd",
+    "ballm-loss",
+    "ballm-optim",
+    "ballm-tokenization",
+    "ballm-bpe",
+    "ballm-embeddings",
+    "ballm-rnn",
+    "ballm-attention",
+    "ballm-mha",
+    "ballm-attnvar",
+    "ballm-moe",
+    "ballm-blocks",
+    "ballm-irishqwen"
+   ],
+   "units": [
+    1
+   ]
+  },
+  {
+   "name": "Exam 02",
+   "date": "2027-04-30",
+   "topics": [
+    "ballm-evals",
+    "ballm-sft",
+    "ballm-rlhf",
+    "ballm-rag-lora",
+    "ballm-reasoning",
+    "ballm-harness",
+    "ballm-env",
+    "ballm-current-events-01",
+    "ballm-current-events-discussion-02",
+    "ballm-review-02-1",
+    "ballm-review-02-02"
+   ],
+   "units": [
+    2
+   ]
+  }
+ ]
+}

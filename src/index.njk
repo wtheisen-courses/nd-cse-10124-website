@@ -76,8 +76,6 @@ extraScript: "static/js/index.js"
 
 <div class="row">
     <div class="col-md-6">
-    {% set practice_packet_01 = resources | findAssignmentResource('Practice Packet 01', '') %}
-    {% set practice_packet_02 = resources | findAssignmentResource('Practice Packet 02', '') %}
     <h3>Coursework</h3>
     <table class="table table-condensed table-bordered table-striped">
         <thead>
@@ -96,11 +94,11 @@ extraScript: "static/js/index.js"
                 <td class="text-center">10 &times; 5</td>
             </tr>
             <tr>
-                <td><span class="label label-danger">Midterm</span> Midterm Exam (15 points for turning in <a class="label label-success" href="{{ practice_packet_01.link }}">Practice Packet 01</a>)</td>
+                <td><span class="label label-danger">Midterm</span> Midterm Exam (15 points for turning in {% if pageOf['packet-01'] %}<a class="label label-success" href="{{ pageOf['packet-01'] }}">Practice Packet 01</a>{% else %}Practice Packet 01{% endif %})</td>
                 <td class="text-center">1 &times; 75</td>
             </tr>
             <tr>
-                <td><span class="label label-danger">Exam</span> Final Exam (25 points for turning in <a class="label label-success" href="{{ practice_packet_02.link }}">Practice Packet 02</a>)</td>
+                <td><span class="label label-danger">Exam</span> Final Exam (25 points for turning in {% if pageOf['packet-02'] %}<a class="label label-success" href="{{ pageOf['packet-02'] }}">Practice Packet 02</a>{% else %}Practice Packet 02{% endif %})</td>
                 <td class="text-center">1 &times; 125</td>
             </tr>
             <tr>
@@ -167,10 +165,10 @@ extraScript: "static/js/index.js"
             <h4><i class="fa fa-calendar"></i> Due Dates</h4>
             <p>
             <ul>
-            <li><p><b>Labs and Homeworks</b> are due by <b>11:59 PM</b> on the <b>Sunday</b> of the due week.</p></li>
+            <li><p><b>Labs and Homeworks</b> are due by <b>11:59 PM</b> on the date listed in the schedule, usually a Sunday.</p></li>
             </ul>
             <ul>
-            <li><p><b>Practice Packets</b> are due by <b>12:30 PM (start of class)</b> on the <b>day of the corresponding exam</b>.</p></li>
+            <li><p><b>Practice Packets</b> are due by the <b>start of class</b> on the <b>day of the corresponding exam</b>.</p></li>
             </ul>
             </p>
         </div>
