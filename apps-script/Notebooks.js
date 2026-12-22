@@ -16,8 +16,8 @@
  */
 
 const NOTEBOOK_CONFIG = Object.freeze({
-  manifestUrl: 'https://raw.githubusercontent.com/wtheisen/ai-landing-page/main/ballm/notebooks.json',
-  rawBase: 'https://raw.githubusercontent.com/wtheisen/ai-landing-page/main/',
+  manifestUrl: 'https://raw.githubusercontent.com/wtheisen-courses/ai-landing-page/published/ballm/notebooks.json',
+  rawBase: 'https://raw.githubusercontent.com/wtheisen-courses/ai-landing-page/published/',
   folderId: '12NkDRl_8M_X5n6SNcwObGrq3LikcezGL',   // CSE 10124 > Notebooks (where Programming_Day_NN_*.ipynb live)
   mimeType: 'application/vnd.google.colaboratory',
   everyMinutes: 10,
