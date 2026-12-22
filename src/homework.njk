@@ -7,7 +7,7 @@ permalink: "homework_{{ hw.numberStr }}.html"
 layout: base.njk
 tags: homework
 eleventyComputed:
-  title: "{{ hw.title }} ({{ hw.points }} pts.)"
+  title: "{{ hw.title }}{% if hw.points %} ({{ hw.points }} pts.){% endif %}"
 icon: fa-book
 navigation:
   - name: "Home"
