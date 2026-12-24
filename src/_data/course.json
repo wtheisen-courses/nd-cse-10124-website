@@ -161,7 +161,8 @@
     {
      "date": "2027-02-11",
      "weekday": "Thu",
-     "kind": "event",
+     "kind": "lecture",
+     "topic": "ballm-attention",
      "title": "Self-Attention"
     },
     {
@@ -198,7 +199,8 @@
     {
      "date": "2027-02-23",
      "weekday": "Tue",
-     "kind": "event",
+     "kind": "lecture",
+     "topic": "ballm-mha",
      "title": "Multi-Head Attention"
     },
     {
