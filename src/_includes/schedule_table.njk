@@ -1,14 +1,6 @@
 {# Schedule table partial - displays the course schedule #}
 {# Expects: schedule and resources (lib/course.js) #}
 
-{# a class's title: its parts joined with "and", with whatever isn't a topic's Lecture in red #}
-{% macro class_title(parts) -%}
-    {%- for part in parts -%}
-        {%- if not loop.first %} and {% endif -%}
-        {%- if part.kind == 'lecture' %}{{ part.title }}{% else %}<i class="text-danger">{{ part.title }}</i>{% endif -%}
-    {%- endfor -%}
-{%- endmacro %}
-
     <div class="row">
         <div class="page-header">
             <h2 id="schedule"><i class="fa fa-calendar"></i> Schedule</h2>
@@ -30,6 +22,17 @@
             text-align: right;
             width: 175px;
             vertical-align: middle;
+        }
+
+        /* On a phone the unit runs down a narrow strip, leaving its width to the topics */
+        @media (max-width: 767px) {
+            table.schedule th:first-child { font-size: 0; }
+            table.schedule td.unit {
+                writing-mode: vertical-rl;
+                text-align: left;
+                width: 30px;
+                white-space: nowrap;
+            }
         }
 
         /* Row striping is handled by JS-applied classes in theme CSS */
@@ -77,15 +80,15 @@
                                     {% set with_resources = (with_resources.push(part), with_resources) %}
                                 {% endif %}
                             {% endfor %}
-                            {% if day.kind == 'off' %}
+                            {% if day.kind == 'off' or day.kind == 'due' %}
                                 <i class="text-muted">{{ day.title }}</i>
                             {% elif day.kind == 'exam' %}
                                 <a href="{{ day.href }}"><i class="text-danger">{{ day.title }}</i></a>
                             {% elif not with_resources | length %}
-                                {{ class_title(day.parts) }}
+                                {{ day.title }}
                             {% else %}
                                 <span onclick="toggleResources('{{ row_id }}','{{ unit_id }}')" style="cursor: pointer;">
-                                    {{ class_title(day.parts) }}
+                                    {{ day.title }}
                                     <i class="fa-solid fa-circle-info"></i>
                                     <i class="fa-solid fa-caret-right caret-icon" id="{{ row_id }}"></i>
                                 </span>
