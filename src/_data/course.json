@@ -11,7 +11,7 @@
    "end": "2027-05-07"
   },
   "meets": {
-   "days": "MWF"
+   "days": "TR"
   },
   "site": "https://10124.williamtheisen.com"
  },
@@ -22,23 +22,30 @@
    "unit": 1,
    "days": [
     {
-     "date": "2027-01-11",
-     "weekday": "Mon",
+     "date": "2027-01-12",
+     "weekday": "Tue",
      "kind": "event",
      "title": "Syllabus"
     },
     {
-     "date": "2027-01-13",
-     "weekday": "Wed",
+     "date": "2027-01-12",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-hdd",
      "title": "High Dimensional Data"
     },
     {
-     "date": "2027-01-15",
-     "weekday": "Fri",
+     "date": "2027-01-14",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-hdd",
+     "title": "High Dimensional Data"
+    },
+    {
+     "date": "2027-01-14",
+     "weekday": "Thu",
      "kind": "event",
-     "title": "Programming Day 01: Linear Transformations"
+     "title": "Linear Transformations"
     },
     {
      "date": "2027-01-17",
@@ -49,44 +56,58 @@
      ]
     },
     {
-     "date": "2027-01-18",
-     "weekday": "Mon",
-     "kind": "off",
-     "title": "MLK Day"
-    },
-    {
-     "date": "2027-01-20",
-     "weekday": "Wed",
+     "date": "2027-01-19",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-loss",
      "title": "Loss Functions"
     },
     {
-     "date": "2027-01-22",
-     "weekday": "Fri",
+     "date": "2027-01-19",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-optim",
      "title": "Optimization"
     },
     {
-     "date": "2027-01-25",
-     "weekday": "Mon",
-     "kind": "event",
-     "title": "Programming Day 02: Neural Networks"
+     "date": "2027-01-21",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-optim",
+     "title": "Optimization"
     },
     {
-     "date": "2027-01-27",
-     "weekday": "Wed",
+     "date": "2027-01-21",
+     "weekday": "Thu",
+     "kind": "event",
+     "title": "Neural Networks"
+    },
+    {
+     "date": "2027-01-26",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-tokenization",
      "title": "Tokenization"
     },
     {
-     "date": "2027-01-29",
-     "weekday": "Fri",
+     "date": "2027-01-26",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-bpe",
      "title": "BPE Tokenization"
+    },
+    {
+     "date": "2027-01-28",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-bpe",
+     "title": "BPE Tokenization"
+    },
+    {
+     "date": "2027-01-28",
+     "weekday": "Thu",
+     "kind": "event",
+     "title": "GPT4 Tokenizer"
     },
     {
      "date": "2027-01-31",
@@ -97,23 +118,30 @@
      ]
     },
     {
-     "date": "2027-02-01",
-     "weekday": "Mon",
-     "kind": "event",
-     "title": "Programming Day 03: GPT4 Tokenizer"
-    },
-    {
-     "date": "2027-02-03",
-     "weekday": "Wed",
+     "date": "2027-02-02",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-embeddings",
      "title": "Text Embeddings"
     },
     {
-     "date": "2027-02-05",
-     "weekday": "Fri",
+     "date": "2027-02-02",
+     "weekday": "Tue",
      "kind": "event",
-     "title": "Anthropic Guest Lecture"
+     "title": "Embedding Layer"
+    },
+    {
+     "date": "2027-02-04",
+     "weekday": "Thu",
+     "kind": "event",
+     "title": "Embedding Layer"
+    },
+    {
+     "date": "2027-02-04",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-rnn",
+     "title": "Recurrent Neural Networks"
     },
     {
      "date": "2027-02-07",
@@ -124,23 +152,16 @@
      ]
     },
     {
-     "date": "2027-02-08",
-     "weekday": "Mon",
-     "kind": "event",
-     "title": "Programming Day 04: Embedding Layer"
-    },
-    {
-     "date": "2027-02-10",
-     "weekday": "Wed",
-     "kind": "lecture",
-     "topic": "ballm-rnn",
-     "title": "Recurrent Neural Networks"
-    },
-    {
-     "date": "2027-02-12",
-     "weekday": "Fri",
+     "date": "2027-02-09",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-attention",
+     "title": "Self-Attention"
+    },
+    {
+     "date": "2027-02-11",
+     "weekday": "Thu",
+     "kind": "event",
      "title": "Self-Attention"
     },
     {
@@ -152,21 +173,15 @@
      ]
     },
     {
-     "date": "2027-02-15",
-     "weekday": "Mon",
-     "kind": "event",
-     "title": "Programming Day 05: Self-Attention"
-    },
-    {
-     "date": "2027-02-17",
-     "weekday": "Wed",
+     "date": "2027-02-16",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-mha",
      "title": "Multi-Head Attention"
     },
     {
-     "date": "2027-02-19",
-     "weekday": "Fri",
+     "date": "2027-02-18",
+     "weekday": "Thu",
      "kind": "lecture",
      "topic": "ballm-attnvar",
      "title": "Attention Variants"
@@ -181,21 +196,28 @@
      ]
     },
     {
-     "date": "2027-02-22",
-     "weekday": "Mon",
+     "date": "2027-02-23",
+     "weekday": "Tue",
      "kind": "event",
-     "title": "Programming Day 06: Multi-Head Attention"
+     "title": "Multi-Head Attention"
     },
     {
-     "date": "2027-02-24",
-     "weekday": "Wed",
+     "date": "2027-02-23",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-moe",
      "title": "Mixture of Experts"
     },
     {
-     "date": "2027-02-26",
-     "weekday": "Fri",
+     "date": "2027-02-25",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-moe",
+     "title": "Mixture of Experts"
+    },
+    {
+     "date": "2027-02-25",
+     "weekday": "Thu",
      "kind": "lecture",
      "topic": "ballm-blocks",
      "title": "Transformer Blocks"
@@ -209,21 +231,15 @@
      ]
     },
     {
-     "date": "2027-03-01",
-     "weekday": "Mon",
-     "kind": "event",
-     "title": "Meta Guest Lecture"
-    },
-    {
-     "date": "2027-03-03",
-     "weekday": "Wed",
+     "date": "2027-03-02",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-irishqwen",
      "title": "Building irishQwen"
     },
     {
-     "date": "2027-03-05",
-     "weekday": "Fri",
+     "date": "2027-03-04",
+     "weekday": "Thu",
      "kind": "lecture",
      "topic": "ballm-irishqwen",
      "title": "Building irishQwen"
@@ -237,45 +253,33 @@
      ]
     },
     {
-     "date": "2027-03-08",
-     "weekday": "Mon",
+     "date": "2027-03-09",
+     "weekday": "Tue",
      "kind": "off",
      "title": "Spring Break"
     },
     {
-     "date": "2027-03-10",
-     "weekday": "Wed",
+     "date": "2027-03-11",
+     "weekday": "Thu",
      "kind": "off",
      "title": "Spring Break"
     },
     {
-     "date": "2027-03-12",
-     "weekday": "Fri",
-     "kind": "off",
-     "title": "Spring Break"
-    },
-    {
-     "date": "2027-03-15",
-     "weekday": "Mon",
+     "date": "2027-03-16",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-irishqwen",
      "title": "Building irishQwen"
     },
     {
-     "date": "2027-03-17",
-     "weekday": "Wed",
+     "date": "2027-03-18",
+     "weekday": "Thu",
      "kind": "event",
      "title": "Review 01"
     },
     {
-     "date": "2027-03-19",
-     "weekday": "Fri",
-     "kind": "event",
-     "title": "Review 01"
-    },
-    {
-     "date": "2027-03-22",
-     "weekday": "Mon",
+     "date": "2027-03-23",
+     "weekday": "Tue",
      "kind": "exam",
      "title": "Exam 01",
      "due": [
@@ -289,40 +293,29 @@
    "unit": 2,
    "days": [
     {
-     "date": "2027-03-24",
-     "weekday": "Wed",
+     "date": "2027-03-25",
+     "weekday": "Thu",
      "kind": "lecture",
      "topic": "ballm-evals",
      "title": "Evaluating LLMs"
     },
     {
-     "date": "2027-03-26",
-     "weekday": "Fri",
-     "kind": "off",
-     "title": "Good Friday"
-    },
-    {
-     "date": "2027-03-29",
-     "weekday": "Mon",
-     "kind": "off",
-     "title": "Easter Monday"
-    },
-    {
-     "date": "2027-03-31",
-     "weekday": "Wed",
+     "date": "2027-03-25",
+     "weekday": "Thu",
      "kind": "lecture",
      "topic": "ballm-sft",
      "title": "Supervised Fine-Tuning"
     },
     {
-     "date": "2027-04-02",
-     "weekday": "Fri",
-     "kind": "event",
-     "title": "Programming Day 09: Supervised Fine-Tuning"
+     "date": "2027-03-30",
+     "weekday": "Tue",
+     "kind": "lecture",
+     "topic": "ballm-sft",
+     "title": "Supervised Fine-Tuning"
     },
     {
-     "date": "2027-04-05",
-     "weekday": "Mon",
+     "date": "2027-04-01",
+     "weekday": "Thu",
      "kind": "lecture",
      "topic": "ballm-rlhf",
      "title": "RLHF"
@@ -330,24 +323,26 @@
     {
      "date": "2027-04-06",
      "weekday": "Tue",
-     "kind": "due",
+     "kind": "lecture",
+     "topic": "ballm-rag-lora",
+     "title": "RAG, LoRA, and Distillation",
      "due": [
       "lab-03",
       "hw-07"
      ]
     },
     {
-     "date": "2027-04-07",
-     "weekday": "Wed",
+     "date": "2027-04-08",
+     "weekday": "Thu",
      "kind": "event",
      "title": "Environment Engineering Activity"
     },
     {
-     "date": "2027-04-09",
-     "weekday": "Fri",
+     "date": "2027-04-08",
+     "weekday": "Thu",
      "kind": "lecture",
-     "topic": "ballm-rag-lora",
-     "title": "RAG, LoRA, and Distillation"
+     "topic": "ballm-reasoning",
+     "title": "Reasoning Models"
     },
     {
      "date": "2027-04-11",
@@ -358,24 +353,32 @@
      ]
     },
     {
-     "date": "2027-04-12",
-     "weekday": "Mon",
+     "date": "2027-04-13",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-reasoning",
      "title": "Reasoning Models"
     },
     {
-     "date": "2027-04-14",
-     "weekday": "Wed",
+     "date": "2027-04-13",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-harness",
      "title": "Harness Engineering"
     },
     {
-     "date": "2027-04-16",
-     "weekday": "Fri",
-     "kind": "event",
-     "title": "NSA Guest Lecture"
+     "date": "2027-04-15",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-env",
+     "title": "Environment Engineering"
+    },
+    {
+     "date": "2027-04-15",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-current-events-01",
+     "title": "Current Events Discussion 01"
     },
     {
      "date": "2027-04-18",
@@ -387,25 +390,32 @@
      ]
     },
     {
-     "date": "2027-04-19",
-     "weekday": "Mon",
-     "kind": "lecture",
-     "topic": "ballm-env",
-     "title": "Environment Engineering"
-    },
-    {
-     "date": "2027-04-21",
-     "weekday": "Wed",
+     "date": "2027-04-20",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-current-events-01",
      "title": "Current Events Discussion 01"
     },
     {
-     "date": "2027-04-23",
-     "weekday": "Fri",
+     "date": "2027-04-20",
+     "weekday": "Tue",
      "kind": "lecture",
      "topic": "ballm-current-events-discussion-02",
      "title": "Current Events Discussion 02"
+    },
+    {
+     "date": "2027-04-22",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-review-02-1",
+     "title": "Review 02-1"
+    },
+    {
+     "date": "2027-04-22",
+     "weekday": "Thu",
+     "kind": "lecture",
+     "topic": "ballm-review-02-02",
+     "title": "Review 02-02"
     },
     {
      "date": "2027-04-25",
@@ -416,22 +426,8 @@
      ]
     },
     {
-     "date": "2027-04-26",
-     "weekday": "Mon",
-     "kind": "lecture",
-     "topic": "ballm-review-02-1",
-     "title": "Review 02-1"
-    },
-    {
-     "date": "2027-04-28",
-     "weekday": "Wed",
-     "kind": "lecture",
-     "topic": "ballm-review-02-02",
-     "title": "Review 02-02"
-    },
-    {
-     "date": "2027-04-30",
-     "weekday": "Fri",
+     "date": "2027-04-27",
+     "weekday": "Tue",
      "kind": "exam",
      "title": "Exam 02",
      "due": [
@@ -2221,7 +2217,8 @@
    "title": "Homework 01",
    "points": 5,
    "due": "2027-01-17",
-   "link": "https://docs.google.com/document/d/1_gWOTEXm4bR6PaLzQxTgEgap6OjxieztXc2sZo_1yjw/copy"
+   "link": "https://docs.google.com/document/d/1_gWOTEXm4bR6PaLzQxTgEgap6OjxieztXc2sZo_1yjw/copy",
+   "pages": {}
   },
   {
    "id": "hw-02",
@@ -2229,7 +2226,8 @@
    "title": "Homework 02",
    "points": 5,
    "due": "2027-01-31",
-   "link": "https://docs.google.com/document/d/1eHTDqRj8guxWswoSMjxJ11HjK7kuo-4tc95QS6ZTS8U/copy"
+   "link": "https://docs.google.com/document/d/1eHTDqRj8guxWswoSMjxJ11HjK7kuo-4tc95QS6ZTS8U/copy",
+   "pages": {}
   },
   {
    "id": "hw-03",
@@ -2237,7 +2235,8 @@
    "title": "Homework 03",
    "points": 5,
    "due": "2027-02-14",
-   "link": "https://docs.google.com/document/d/1xnaEtfs1lBAh5EL9tiopeI2aVRCF319b2FdQ9PEDdbk/copy"
+   "link": "https://docs.google.com/document/d/1xnaEtfs1lBAh5EL9tiopeI2aVRCF319b2FdQ9PEDdbk/copy",
+   "pages": {}
   },
   {
    "id": "hw-04",
@@ -2245,7 +2244,8 @@
    "title": "Homework 04",
    "points": 5,
    "due": "2027-02-21",
-   "link": "https://docs.google.com/document/d/1D7AqItMUW9PG2NrNdL_b2MOkKaAotYW73GwCrfQPq54/copy"
+   "link": "https://docs.google.com/document/d/1D7AqItMUW9PG2NrNdL_b2MOkKaAotYW73GwCrfQPq54/copy",
+   "pages": {}
   },
   {
    "id": "hw-05",
@@ -2253,7 +2253,8 @@
    "title": "Homework 05",
    "points": 5,
    "due": "2027-02-28",
-   "link": "https://docs.google.com/document/d/1ywVIdaagxD-1GSWxyxmCUH4lJAmdVeqKV8iKRTw21yE/copy"
+   "link": "https://docs.google.com/document/d/1ywVIdaagxD-1GSWxyxmCUH4lJAmdVeqKV8iKRTw21yE/copy",
+   "pages": {}
   },
   {
    "id": "hw-06",
@@ -2261,7 +2262,8 @@
    "title": "Homework 06",
    "points": 5,
    "due": "2027-03-07",
-   "link": "https://docs.google.com/document/d/1u-EjkJt-sFTYx7l-AI72J002FrpiodohwE1iy0cMUcQ/copy"
+   "link": "https://docs.google.com/document/d/1u-EjkJt-sFTYx7l-AI72J002FrpiodohwE1iy0cMUcQ/copy",
+   "pages": {}
   },
   {
    "id": "hw-07",
@@ -2269,7 +2271,8 @@
    "title": "Homework 07",
    "points": 5,
    "due": "2027-04-06",
-   "link": "https://docs.google.com/document/d/1Zo7Mm3nb293SjLCbiOfW_oOTgYVuxMj5cF2hpz2xmYg/copy"
+   "link": "https://docs.google.com/document/d/1Zo7Mm3nb293SjLCbiOfW_oOTgYVuxMj5cF2hpz2xmYg/copy",
+   "pages": {}
   },
   {
    "id": "hw-08",
@@ -2277,7 +2280,8 @@
    "title": "Homework 08",
    "points": 5,
    "due": "2027-04-11",
-   "link": "https://docs.google.com/document/d/1ZKM29OLpqdlRWTPWHza7rUJLoqN57Kdeqtma95Dqz5w/copy"
+   "link": "https://docs.google.com/document/d/1ZKM29OLpqdlRWTPWHza7rUJLoqN57Kdeqtma95Dqz5w/copy",
+   "pages": {}
   },
   {
    "id": "hw-09",
@@ -2285,14 +2289,16 @@
    "title": "Homework 09",
    "points": 5,
    "due": "2027-04-18",
-   "link": "https://docs.google.com/document/d/1VTE2M_yXYBcoN0oPRMhVCU-tYju-e8Cdgr1EnKsbp1k/copy"
+   "link": "https://docs.google.com/document/d/1VTE2M_yXYBcoN0oPRMhVCU-tYju-e8Cdgr1EnKsbp1k/copy",
+   "pages": {}
   },
   {
    "id": "hw-10",
    "kind": "document",
    "title": "Homework 10",
    "points": 5,
-   "due": "2027-04-25"
+   "due": "2027-04-25",
+   "pages": {}
   },
   {
    "id": "lab-01",
@@ -2331,28 +2337,28 @@
    "kind": "notebook",
    "title": "Lab 05 - Practice Packet 02 Study Assistant",
    "points": 10,
-   "due": "2027-04-30",
+   "due": "2027-04-27",
    "link": "https://colab.research.google.com/drive/128tzlgLGJ83z-VY43gJt5DY-A6M2ESzz?usp=sharing"
   },
   {
    "id": "packet-01",
    "kind": "packet",
    "title": "Practice Packet 01",
-   "due": "2027-03-22",
+   "due": "2027-03-23",
    "link": "https://docs.google.com/document/d/1UZAJwr-iqAFDbqK2NJHTTctP5ivvnJmO11mPo-rhKg4/edit?usp=sharing"
   },
   {
    "id": "packet-02",
    "kind": "packet",
    "title": "Practice Packet 02",
-   "due": "2027-04-30",
+   "due": "2027-04-27",
    "link": "https://docs.google.com/document/d/1tNfbVND8Cpmgp4cRAGi6xgOdnWAwa40x1kXqPC6Wf_w/edit?usp=sharing"
   }
  ],
  "exams": [
   {
    "name": "Exam 01",
-   "date": "2027-03-22",
+   "date": "2027-03-23",
    "topics": [
     "ballm-hdd",
     "ballm-loss",
@@ -2374,7 +2380,7 @@
   },
   {
    "name": "Exam 02",
-   "date": "2027-04-30",
+   "date": "2027-04-27",
    "topics": [
     "ballm-evals",
     "ballm-sft",
